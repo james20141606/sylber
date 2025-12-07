@@ -11,9 +11,9 @@ from transformers import HubertModel, HubertConfig, BertModel, BertConfig
 from .ema_module import EMAModule
 from torch.optim.lr_scheduler import LambdaLR
 from torch.nn import init
-from utils.segment_utils import get_segment, Thresholder
-from utils.lr_schedule import COSLRLAMBDA
-from utils.noise_utils import NoiseMixer
+from sylber.utils.segment_utils import get_segment, Thresholder
+from sylber.utils.lr_schedule import COSLRLAMBDA
+from sylber.utils.noise_utils import NoiseMixer
 import torchaudio
 
     
